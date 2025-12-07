@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indigo Art Gallery</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<img src="flamingtext_com-2155804225.png" alt="Indigo Art Gallery Logo" class="logo">
+</header>
+
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="">Who We Are</a></li>
+<li><a href="">What We Do</a></li>
+<li><a href="studio.html">The Studio</a></li>
+</ul>
+</nav>
+<section class="home-intro">
+    <h1>Welcome to Indigo Art Gallery</h1>
+    <p>
+        Indigo Art Gallery is a creative space dedicated to bringing the community
+        together through art, expression, and imagination. Our gallery offers
+        immersive classes, inspiring exhibitions, and hands-on creative experiences
+        for artists of all ages and skill levels.
+    </p>
+</section>
+<section class="events-section">
+    <h2>Upcoming Events</h2>
+
+    <div class="events-container">
+        <div class="event-description">
+            <h3>Community Paint Night</h3>
+            <p>
+                Join us every Friday evening for a relaxed, guided painting experience.
+                All supplies are included and all skill levels are welcome.
+            </p>
+
+            <h3>Teen Art Workshop</h3>
+            <p>
+                A creative space for young artists ages 13–18 to experiment with
+                acrylics, charcoal, and mixed media.
+            </p>
+
+            <h3>Local Artist Showcase</h3>
+            <p>
+                Experience rotating collections from local talent and support the
+                creative voices of our community.
+            </p>
+        </div>
+
+        <div class="event-highlights">
+            <h3>Event Highlights</h3>
+            <ul>
+                <li>Fridays @ 6:00 PM — Community Paint Night</li>
+                <li>Saturdays @ 1:00 PM — Teen Workshop</li>
+                <li>Monthly — Artist Showcase</li>
+            </ul>
+            <h3>Request to Attend an Event</h3>
+
+<form class="event-form" action="mailto:info@indigoartgallery.com" method="post" enctype="text/plain">
+
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Your full name...">
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="Your email address...">
+
+    <label for="event">Select Event</label>
+    <select id="event" name="event">
+        <option value="Paint Night">Community Paint Night</option>
+        <option value="Workshop">Teen Art Workshop</option>
+        <option value="Showcase">Local Artist Showcase</option>
+    </select>
+
+    <label for="people">Number of Attendees</label>
+    <input type="number" id="people" name="people" min="1" max="10" placeholder="1">
+
+    <label for="message">Questions / Requests</label>
+    <textarea id="message" name="message" placeholder="Let us know if you have any questions..."></textarea>
+
+    <div class="form-buttons">
+        <input type="submit" value="Submit Inquiry">
+        <input type="reset" value="Reset">
+    </div>
+
+</form>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p><strong>Indigo Art Gallery</strong></p>
+    <p>123 Art Lane, Downtown District</p>
+    <p>Email: info@indigoartgallery.com | Phone: (555) 123-4567</p>
+</footer>
+
+</body>
+</html>
